@@ -1,0 +1,2426 @@
+{
+  "mode": "comparison",
+  "source": "https://wakullatax.com/s/WakullaCountyCertificates-ktpd.xlsx",
+  "checkedAt": "2026-12-15T07:45:58.542036+00:00",
+  "previousCheckedAt": "2026-12-07T23:52:40.831937+00:00",
+  "summary": {
+    "baselineRecords": 224,
+    "currentRecords": 213,
+    "added": 0,
+    "missingFromLatest": 11,
+    "statusChanged": 0,
+    "amountChanged": 213
+  },
+  "changes": [
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-010|18|2023",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2022",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-035-008-07811-000|18|2019",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-037-238-09734-s12|18|2023",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-037-239-09734-n12|18|2023",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-043-010-09301-000|18|2020",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-043-010-09395-000|18|2019",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-043-010-09396-000|18|2019",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|00-00-086-195-11586-f21|18|2025",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|23-5s-02w-128-02816-079|18|2023",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "missing-from-report",
+      "certificateKey": "fl|wakulla|35-3s-01e-263-05538-136|18|2022",
+      "classification": "reason-unknown-check-county",
+      "isRedemptionConfirmed": false
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-003-082-06186-001|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "100.88",
+          "after": "101.54"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-003-082-06186-001|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "104.85",
+          "after": "105.6"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-003-082-06186-001|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "93.23",
+          "after": "94.03"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-003-082-06186-001|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "74.760000000000005",
+          "after": "75.47"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-003-082-06186-001|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "60.94",
+          "after": "61.58"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-003-082-06186-001|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "63.1",
+          "after": "63.89"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06331-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "55.35",
+          "after": "55.93"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06331-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.96",
+          "after": "58.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-007|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.150000000000006",
+          "after": "70.81"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-007|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.47",
+          "after": "57.06"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-007|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "58.92",
+          "after": "59.64"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-008|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.489999999999995",
+          "after": "71.150000000000006"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-008|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.76",
+          "after": "57.35"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-008|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.17",
+          "after": "59.9"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-009|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "67.430000000000007",
+          "after": "68.06"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-009|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "54.08",
+          "after": "54.64"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-009|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.87",
+          "after": "57.57"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-010|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "54.08",
+          "after": "54.64"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-015-000-06336-010|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.87",
+          "after": "57.57"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08548-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "161.30000000000001",
+          "after": "162.37"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08548-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "159.18",
+          "after": "160.33000000000001"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08548-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "173.37",
+          "after": "174.75"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08548-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "182.16",
+          "after": "183.78"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08548-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "187.09",
+          "after": "188.96"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08548-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "139.44999999999999",
+          "after": "141.28"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "127.73",
+          "after": "128.57"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "128.97",
+          "after": "129.9"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "132.68",
+          "after": "133.72999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "128.06",
+          "after": "129.32"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "100.9",
+          "after": "102.02"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-034-009-08560-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "132.41",
+          "after": "134.13999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "126.49",
+          "after": "127.32"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "128.97",
+          "after": "129.9"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "132.68",
+          "after": "133.72999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "125.5",
+          "after": "126.6"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "115.32",
+          "after": "116.45"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "97.22",
+          "after": "98.29"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07137-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "98.81",
+          "after": "100.09"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "94.22",
+          "after": "94.83"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "98.86",
+          "after": "99.56"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "90.49",
+          "after": "91.19"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "87",
+          "after": "87.74"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "66.849999999999994",
+          "after": "67.47"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "53.58",
+          "after": "54.14"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-07825-001|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "58.96",
+          "after": "59.69"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "126.49",
+          "after": "127.32"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "128.97",
+          "after": "129.9"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "132.68",
+          "after": "133.72999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "125.5",
+          "after": "126.6"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "115.32",
+          "after": "116.45"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "97.22",
+          "after": "98.29"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-035-008-08025-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "98.81",
+          "after": "100.09"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-037-238-09734-s12|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.54",
+          "after": "60.27"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-037-239-09734-n12|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.82",
+          "after": "57.42"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-037-239-09734-n12|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.23",
+          "after": "59.96"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-043-010-09301-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "98.19",
+          "after": "98.83"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-043-010-09301-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "95.35",
+          "after": "96.17"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-043-010-09301-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "77.819999999999993",
+          "after": "78.56"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-043-010-09301-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "63.06",
+          "after": "63.73"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-043-010-09301-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "64.48",
+          "after": "65.28"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-069-000-10114-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "91.08",
+          "after": "91.86"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-069-000-10114-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.37",
+          "after": "71.03"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-069-000-10114-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.66",
+          "after": "57.25"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-069-000-10114-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.08",
+          "after": "59.81"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10505-025|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "96.37",
+          "after": "96.99"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10505-025|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "100.79",
+          "after": "101.51"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10505-025|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "98.93",
+          "after": "99.78"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10505-025|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "77.66",
+          "after": "78.400000000000006"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10505-025|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "142.86000000000001",
+          "after": "144.47999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10505-025|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "108.47",
+          "after": "109.88"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "96.37",
+          "after": "96.99"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "100.79",
+          "after": "101.51"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "93.76",
+          "after": "94.49"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "89.93",
+          "after": "90.7"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.3",
+          "after": "70.959999999999994"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "54.97",
+          "after": "55.54"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10506-021|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "108.25",
+          "after": "109.66"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10507-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "96.35",
+          "after": "96.97"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10507-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "93.76",
+          "after": "94.49"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10507-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "89.93",
+          "after": "90.7"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10507-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.3",
+          "after": "70.959999999999994"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10507-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.1",
+          "after": "57.7"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10507-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.9",
+          "after": "60.64"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "152.86000000000001",
+          "after": "153.87"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "151.58000000000001",
+          "after": "152.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "140.26",
+          "after": "141.37"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "130.88",
+          "after": "132.03"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "118.47",
+          "after": "119.63"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.7",
+          "after": "58.31"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-077-014-10513-018|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "60.44",
+          "after": "61.19"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "123.67",
+          "after": "124.48"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "126.39",
+          "after": "127.29"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "119.76",
+          "after": "120.7"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "123.64",
+          "after": "124.72"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "108.63",
+          "after": "109.69"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "78.83",
+          "after": "79.69"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10892-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "80.150000000000006",
+          "after": "81.17"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "95.33",
+          "after": "95.94"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "99.92",
+          "after": "100.63"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "93.09",
+          "after": "93.81"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "89.79",
+          "after": "90.56"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.62",
+          "after": "71.28"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.88",
+          "after": "57.48"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10893-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.69",
+          "after": "60.43"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10903-006|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "99.96",
+          "after": "100.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10903-006|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "93.09",
+          "after": "93.81"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10903-006|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "89.79",
+          "after": "90.56"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10903-006|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.62",
+          "after": "71.28"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10903-006|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.88",
+          "after": "57.48"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10903-006|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.69",
+          "after": "60.43"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "105.98",
+          "after": "106.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "109.87",
+          "after": "110.65"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "103.05",
+          "after": "103.85"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "102.45",
+          "after": "103.34"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "84.87",
+          "after": "85.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.7",
+          "after": "58.31"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10915-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "60.47",
+          "after": "61.21"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10986-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "105.98",
+          "after": "106.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10986-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "109.87",
+          "after": "110.65"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10986-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "102.45",
+          "after": "103.34"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10986-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "84.87",
+          "after": "85.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10986-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "55.35",
+          "after": "55.93"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10986-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.96",
+          "after": "58.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10987-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "105.98",
+          "after": "106.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10987-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "109.87",
+          "after": "110.65"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10987-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "102.45",
+          "after": "103.34"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10987-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "84.87",
+          "after": "85.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10987-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "55.35",
+          "after": "55.93"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-10987-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.96",
+          "after": "58.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11007-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "87.31",
+          "after": "88.14"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "109.26",
+          "after": "109.97"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "112.42",
+          "after": "113.22"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "105.66",
+          "after": "106.48"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "105.06",
+          "after": "105.97"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "87.31",
+          "after": "88.14"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "73.95",
+          "after": "74.75"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11010-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "75.55",
+          "after": "76.510000000000005"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11023-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "84.87",
+          "after": "85.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11023-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "60.77",
+          "after": "61.52"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-078-013-11048-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "84.87",
+          "after": "85.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-095-000-11704-011|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "94.2",
+          "after": "95.01"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-095-000-11704-011|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "73.069999999999993",
+          "after": "73.760000000000005"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-095-000-11704-011|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.01",
+          "after": "59.63"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-095-000-11704-011|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "61.11",
+          "after": "61.86"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-114-088-11823-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "108.55",
+          "after": "109.95"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-121-000-11968-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "242.63",
+          "after": "244.81"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-121-000-11968-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "208.1",
+          "after": "210.19"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-121-000-11968-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "174.16",
+          "after": "176.48"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|00-00-121-000-11969-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "77.19",
+          "after": "78.16"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|02-4s-01e-000-05593-001|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.41",
+          "after": "60.04"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|02-4s-01e-000-05593-001|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "61.49",
+          "after": "62.25"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03744-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "96.74",
+          "after": "97.36"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03744-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "101.13",
+          "after": "101.85"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03744-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "90.21",
+          "after": "90.98"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03744-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.62",
+          "after": "71.28"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03744-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.38",
+          "after": "60.11"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03745-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "70.62",
+          "after": "71.28"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03745-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.38",
+          "after": "60.11"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|03-6s-02w-035-03762-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "76.88",
+          "after": "77.61"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-3s-01w-000-04289-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "66.959999999999994",
+          "after": "67.59"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-3s-01w-000-04289-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "56.52",
+          "after": "57.21"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-5s-02w-000-02606-001|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "261.98",
+          "after": "263.75"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-5s-02w-000-02606-001|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "249.75",
+          "after": "251.58"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-5s-02w-000-02606-001|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "229.98",
+          "after": "231.84"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-5s-02w-000-02606-001|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "209.8",
+          "after": "211.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-5s-02w-000-02606-001|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "173.67",
+          "after": "175.4"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|05-5s-02w-000-02606-001|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "162.66999999999999",
+          "after": "164.82"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|11-4s-01e-071-05757-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "91.81",
+          "after": "92.7"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|12-5s-03w-040-00840-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "268.60000000000002",
+          "after": "270.42"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|12-5s-03w-040-00840-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "196.76",
+          "after": "199.38"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|12-5s-03w-063-00787-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "194.93",
+          "after": "196.24"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|12-5s-03w-063-00787-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "161.21",
+          "after": "162.63999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|12-5s-03w-063-00787-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "131.81",
+          "after": "133.1"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|17-3s-01e-096-05377-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "99.19",
+          "after": "99.83"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|17-3s-01e-096-05377-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "103.34",
+          "after": "104.07"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|17-3s-01e-096-05377-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "92.02",
+          "after": "92.81"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|17-3s-01e-096-05377-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "72.2",
+          "after": "72.88"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|17-3s-01e-096-05377-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "58.76",
+          "after": "59.38"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|17-3s-01e-096-05377-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "61.16",
+          "after": "61.92"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|23-4s-02w-343-02034-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "93.23",
+          "after": "94.03"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-2s-01w-000-03978-000|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "262.07",
+          "after": "263.83999999999997"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-2s-01w-000-03978-000|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "249.83",
+          "after": "251.66"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-2s-01w-000-03978-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "209.8",
+          "after": "211.68"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-2s-01w-000-03978-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "173.67",
+          "after": "175.4"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-000-02975-002|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "99.39",
+          "after": "100.03"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-000-02975-002|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "92.12",
+          "after": "92.91"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-000-02975-002|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "73.790000000000006",
+          "after": "74.489999999999995"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-000-02975-002|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "62.12",
+          "after": "62.89"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-057-03222-010|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "107.59",
+          "after": "108.29"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-057-03222-010|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "98.08",
+          "after": "98.93"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-057-03222-010|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "77.42",
+          "after": "78.150000000000006"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|24-5s-02w-057-03222-010|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "64.489999999999995",
+          "after": "65.290000000000006"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|25-2s-02w-000-01439-003|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.38",
+          "after": "60.11"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|25-3s-01e-093-05462-000|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "57.32",
+          "after": "57.92"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|25-3s-01e-093-05462-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.77",
+          "after": "60.51"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|25-5s-02w-046-03409-001|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "59.95",
+          "after": "60.69"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|27-3s-02w-000-01679-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "96.47",
+          "after": "97.3"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|27-3s-02w-000-01679-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "75.010000000000005",
+          "after": "75.72"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|27-3s-02w-000-01679-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "62.57",
+          "after": "63.35"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|29-5s-03w-000-01207-000|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "61.91",
+          "after": "62.67"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|31-4s-02w-000-02372-000|18|2021",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "118.2",
+          "after": "119.13"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|31-4s-02w-000-02372-000|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "88.93",
+          "after": "89.78"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|34-3s-01e-000-05537-000|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "99.31",
+          "after": "100.16"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-3s-01e-263-05538-135|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "332.41",
+          "after": "335.41"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-3s-01e-263-05538-135|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "237.25",
+          "after": "239.98"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-3s-01e-263-05538-135|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "211.57",
+          "after": "214.4"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-3s-01e-263-05538-136|18|2024",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "237.25",
+          "after": "239.98"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-3s-01e-263-05538-136|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "211.57",
+          "after": "214.4"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-5s-02w-000-03564-006|18|2019",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "130.96",
+          "after": "131.82"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-5s-02w-000-03564-006|18|2020",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "132.71",
+          "after": "133.66999999999999"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-5s-02w-000-03564-006|18|2022",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "117.27",
+          "after": "118.29"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-5s-02w-000-03564-006|18|2023",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "109.1",
+          "after": "110.16"
+        }
+      },
+      "requiresReview": true
+    },
+    {
+      "type": "amount-changed",
+      "certificateKey": "fl|wakulla|35-5s-02w-000-03564-006|18|2025",
+      "changedFields": {
+        "unpaidBalanceRaw": {
+          "before": "90.22",
+          "after": "91.38"
+        }
+      },
+      "requiresReview": true
+    }
+  ],
+  "note": "A certificate missing from the new file is NOT proof of redemption."
+}
