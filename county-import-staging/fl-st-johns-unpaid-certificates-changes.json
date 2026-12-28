@@ -1,0 +1,16 @@
+{
+  "mode": "comparison",
+  "source": "https://sjctax.us/downloads/Unredeemed_County_Individual_Certificates.csv",
+  "checkedAt": "2026-12-28T21:06:17.166064+00:00",
+  "previousCheckedAt": "2026-12-21T19:56:46.957392+00:00",
+  "summary": {
+    "baselineRecords": 4091,
+    "currentRecords": 4091,
+    "added": 0,
+    "missingFromLatest": 0,
+    "statusChanged": 0,
+    "amountChanged": 0
+  },
+  "changes": [],
+  "note": "A certificate missing from the new file is NOT proof of redemption."
+}
